@@ -1,9 +1,6 @@
 name: Update rules_ng2 (Daily)
 
 on:
-  schedule:
-    # 04:30 CST (UTC+8) every day
-    - cron: "30 20 * * *"
   workflow_dispatch:
     inputs:
       allow_large_drop:
